@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="100%" height="100%">
+  <circle cx="32" cy="32" r="30" fill="#FFE4E6"/>
+  <!-- Cheerful Star with smiling face -->
+  <polygon points="32,12 37.5,23.5 50,25 41,33.5 43.5,46 32,40 20.5,46 23,33.5 14,25 26.5,23.5" fill="#F43F5E" stroke="#E11D48" stroke-width="2"/>
+  <polygon points="32,15 36.5,24.5 47,26 39,33.5 41,44 32,38.5 23,44 25,33.5 17,26 27.5,24.5" fill="#FB7185"/>
+  <!-- Cute smile inside star -->
+  <circle cx="28" cy="28" r="2" fill="#FFFFFF"/>
+  <circle cx="36" cy="28" r="2" fill="#FFFFFF"/>
+  <path d="M29 33 Q32 36 35 33" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>

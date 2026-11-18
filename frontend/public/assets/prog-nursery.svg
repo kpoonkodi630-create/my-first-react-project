@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <circle cx="50" cy="50" r="46" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="2"/>
+  <!-- Palette -->
+  <path d="M22 55 Q20 25 50 22 Q80 20 82 50 Q83 75 65 78 Q55 80 50 72 Q45 64 35 68 Q25 72 22 55 Z" fill="#FDE047" stroke="#D97706" stroke-width="2"/>
+  <circle cx="36" cy="36" r="5" fill="#EF4444"/>
+  <circle cx="52" cy="32" r="5" fill="#3B82F6"/>
+  <circle cx="68" cy="38" r="5" fill="#10B981"/>
+  <circle cx="72" cy="54" r="5" fill="#8B5CF6"/>
+  <circle cx="35" cy="52" r="6" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+  <!-- Paintbrush -->
+  <g transform="translate(42, 42) rotate(45)">
+    <rect x="-3" y="10" width="6" height="35" rx="2" fill="#78350F"/>
+    <rect x="-4" y="2" width="8" height="8" rx="1" fill="#94A3B8"/>
+    <path d="M-4 2 Q0 -10 4 2 Z" fill="#EF4444"/>
+  </g>
+  <!-- Music note -->
+  <path d="M72 16 L84 12 L84 26 M76 28 A4 4 0 1 1 72 24 A4 4 0 0 1 76 28 M84 26 A4 4 0 1 1 80 22 A4 4 0 0 1 84 26" fill="#EC4899" stroke="#EC4899" stroke-width="2"/>
+</svg>

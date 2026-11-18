@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <linearGradient id="busGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="60%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="glassGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0F7FA"/>
+      <stop offset="100%" stop-color="#B2EBF2"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="600" height="450" fill="url(#skyGrad)" rx="20"/>
+  <!-- Sun & Clouds -->
+  <circle cx="500" cy="80" r="45" fill="#FBBF24" opacity="0.9"/>
+  <circle cx="500" cy="80" r="55" fill="#FDE68A" opacity="0.4"/>
+  <g fill="#FFFFFF" opacity="0.85">
+    <ellipse cx="120" cy="90" rx="45" ry="25"/>
+    <ellipse cx="155" cy="80" rx="35" ry="25"/>
+    <ellipse cx="90" cy="95" rx="30" ry="20"/>
+  </g>
+  <!-- Hills & Green Grass -->
+  <path d="M-20 340 Q150 290 320 320 T620 310 L620 450 L-20 450 Z" fill="#86EFAC"/>
+  <path d="M-20 360 Q200 320 420 350 T620 335 L620 450 L-20 450 Z" fill="#4ADE80"/>
+  <!-- Road -->
+  <rect x="0" y="380" width="600" height="70" fill="#64748B"/>
+  <line x1="20" y1="415" x2="100" y2="415" stroke="#FDE047" stroke-width="6" stroke-dasharray="25 20"/>
+  <line x1="140" y1="415" x2="580" y2="415" stroke="#FDE047" stroke-width="6" stroke-dasharray="35 25"/>
+  <!-- School Bus Body -->
+  <g filter="url(#softShadow)">
+    <!-- Shadow under bus -->
+    <ellipse cx="300" cy="385" rx="210" ry="14" fill="#1E293B" opacity="0.3"/>
+    <!-- Main Yellow Bus Body -->
+    <path d="M120 200 Q120 170 150 170 L430 170 Q480 170 495 210 L510 260 Q520 270 520 290 L520 350 Q520 360 510 360 L110 360 Q100 360 100 345 L100 230 Q100 200 120 200 Z" fill="url(#busGrad)"/>
+    <!-- Black Stripes -->
+    <rect x="100" y="275" width="418" height="12" fill="#1E293B"/>
+    <rect x="100" y="325" width="418" height="6" fill="#1E293B"/>
+    <!-- Windows -->
+    <!-- Front Windshield -->
+    <path d="M445 185 L480 185 Q492 205 500 245 L445 245 Z" fill="url(#glassGrad)" stroke="#1E293B" stroke-width="3"/>
+    <!-- Side Windows with kids waving -->
+    <rect x="120" y="185" width="60" height="60" rx="8" fill="url(#glassGrad)" stroke="#1E293B" stroke-width="3"/>
+    <rect x="195" y="185" width="60" height="60" rx="8" fill="url(#glassGrad)" stroke="#1E293B" stroke-width="3"/>
+    <rect x="270" y="185" width="60" height="60" rx="8" fill="url(#glassGrad)" stroke="#1E293B" stroke-width="3"/>
+    <rect x="345" y="185" width="60" height="60" rx="8" fill="url(#glassGrad)" stroke="#1E293B" stroke-width="3"/>
+    <!-- Little Kids inside Windows -->
+    <!-- Kid 1 -->
+    <circle cx="150" cy="220" r="16" fill="#FBCFE8"/>
+    <circle cx="150" cy="216" r="14" fill="#FED7AA"/>
+    <path d="M140 210 Q150 198 160 210" stroke="#78350F" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="145" cy="216" r="2" fill="#1F2937"/>
+    <circle cx="155" cy="216" r="2" fill="#1F2937"/>
+    <path d="M147 222 Q150 225 153 222" stroke="#EF4444" stroke-width="2" fill="none"/>
+    <!-- Waving hand -->
+    <ellipse cx="172" cy="210" rx="5" ry="7" fill="#FED7AA" transform="rotate(25 172 210)"/>
+    <!-- Kid 2 -->
+    <circle cx="225" cy="216" r="14" fill="#FDE68A"/>
+    <path d="M214 212 Q225 200 236 212" stroke="#1E293B" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="221" cy="216" r="2" fill="#1F2937"/>
+    <circle cx="229" cy="216" r="2" fill="#1F2937"/>
+    <path d="M222 222 Q225 226 228 222" stroke="#EF4444" stroke-width="2" fill="none"/>
+    <!-- Kid 3 -->
+    <circle cx="300" cy="216" r="14" fill="#FED7AA"/>
+    <path d="M288 210 Q300 196 312 210" stroke="#B45309" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="296" cy="216" r="2" fill="#1F2937"/>
+    <circle cx="304" cy="216" r="2" fill="#1F2937"/>
+    <path d="M298 222 Q300 226 302 222" stroke="#EF4444" stroke-width="2" fill="none"/>
+    <!-- Waving hand -->
+    <ellipse cx="322" cy="208" rx="5" ry="7" fill="#FED7AA" transform="rotate(30 322 208)"/>
+    <!-- Driver -->
+    <circle cx="470" cy="220" r="15" fill="#FED7AA"/>
+    <path d="M455 212 Q470 202 485 212" stroke="#1E293B" stroke-width="7" stroke-linecap="round"/>
+    <!-- School Bus Text -->
+    <rect x="180" y="293" width="220" height="26" rx="5" fill="#FEF08A"/>
+    <text x="290" y="312" font-family="'Arial Black', Impact, sans-serif" font-weight="bold" font-size="16" fill="#1E293B" text-anchor="middle" letter-spacing="3">LITTLE CHAMPS BUS</text>
+    <!-- Front Grill & Headlight -->
+    <rect x="508" y="290" width="14" height="22" rx="4" fill="#F87171"/>
+    <circle cx="512" cy="270" r="10" fill="#FEF08A" stroke="#CBD5E1" stroke-width="3"/>
+    <!-- Wheels -->
+    <!-- Back Wheel -->
+    <g transform="translate(160, 360)">
+      <circle cx="0" cy="0" r="38" fill="#1E293B"/>
+      <circle cx="0" cy="0" r="24" fill="#94A3B8"/>
+      <circle cx="0" cy="0" r="12" fill="#475569"/>
+      <circle cx="0" cy="0" r="6" fill="#F8FAFC"/>
+    </g>
+    <!-- Front Wheel -->
+    <g transform="translate(420, 360)">
+      <circle cx="0" cy="0" r="38" fill="#1E293B"/>
+      <circle cx="0" cy="0" r="24" fill="#94A3B8"/>
+      <circle cx="0" cy="0" r="12" fill="#475569"/>
+      <circle cx="0" cy="0" r="6" fill="#F8FAFC"/>
+    </g>
+    <!-- Stop Sign -->
+    <polygon points="415,280 430,270 445,280 445,295 430,305 415,295" fill="#EF4444" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="430" y="292" font-family="Arial, sans-serif" font-weight="bold" font-size="8" fill="#FFFFFF" text-anchor="middle">STOP</text>
+  </g>
+  <!-- Flowers and Grass details -->
+  <circle cx="50" cy="400" r="6" fill="#F43F5E"/>
+  <circle cx="70" cy="405" r="5" fill="#FBBF24"/>
+  <circle cx="540" cy="400" r="7" fill="#A855F7"/>
+  <circle cx="560" cy="406" r="6" fill="#EC4899"/>
+</svg>

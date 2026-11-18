@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="tRoom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#FED7AA"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#tRoom)" rx="20"/>
+  <!-- Play Mat with geometric color patches -->
+  <rect x="40" y="280" width="520" height="140" rx="20" fill="#E0E7FF"/>
+  <rect x="60" y="300" width="110" height="100" rx="10" fill="#93C5FD"/>
+  <rect x="180" y="300" width="110" height="100" rx="10" fill="#FCA5A5"/>
+  <rect x="300" y="300" width="110" height="100" rx="10" fill="#86EFAC"/>
+  <rect x="420" y="300" width="110" height="100" rx="10" fill="#FDE047"/>
+  <!-- Giant Teddy Bear -->
+  <g transform="translate(70, 160)">
+    <!-- Ears -->
+    <circle cx="45" cy="45" r="16" fill="#B45309"/>
+    <circle cx="45" cy="45" r="9" fill="#FCD34D"/>
+    <circle cx="115" cy="45" r="16" fill="#B45309"/>
+    <circle cx="115" cy="45" r="9" fill="#FCD34D"/>
+    <!-- Head -->
+    <circle cx="80" cy="75" r="42" fill="#D97706"/>
+    <!-- Muzzle -->
+    <ellipse cx="80" cy="88" rx="22" ry="16" fill="#FDE68A"/>
+    <ellipse cx="80" cy="80" rx="7" ry="5" fill="#78350F"/>
+    <path d="M75 88 Q80 94 85 88" stroke="#78350F" stroke-width="2" fill="none"/>
+    <!-- Eyes -->
+    <circle cx="68" cy="70" r="4" fill="#1F2937"/>
+    <circle cx="92" cy="70" r="4" fill="#1F2937"/>
+    <!-- Bow tie -->
+    <polygon points="65,115 80,123 65,131" fill="#EF4444"/>
+    <polygon points="95,115 80,123 95,131" fill="#EF4444"/>
+    <circle cx="80" cy="123" r="5" fill="#DC2626"/>
+    <!-- Belly -->
+    <ellipse cx="80" cy="165" rx="45" ry="42" fill="#D97706"/>
+    <ellipse cx="80" cy="165" rx="28" ry="26" fill="#FDE68A"/>
+    <!-- Paws -->
+    <circle cx="35" cy="155" r="16" fill="#B45309"/>
+    <circle cx="125" cy="155" r="16" fill="#B45309"/>
+    <circle cx="50" cy="205" r="18" fill="#B45309"/>
+    <circle cx="110" cy="205" r="18" fill="#B45309"/>
+  </g>
+  <!-- Wooden Building Blocks Pyramid -->
+  <g transform="translate(240, 210)">
+    <!-- Bottom row -->
+    <rect x="0" y="60" width="38" height="38" rx="4" fill="#EF4444"/>
+    <text x="19" y="86" font-family="'Arial Black'" font-size="20" fill="#FFFFFF" text-anchor="middle">A</text>
+    <rect x="44" y="60" width="38" height="38" rx="4" fill="#3B82F6"/>
+    <text x="63" y="86" font-family="'Arial Black'" font-size="20" fill="#FFFFFF" text-anchor="middle">B</text>
+    <rect x="88" y="60" width="38" height="38" rx="4" fill="#10B981"/>
+    <text x="107" y="86" font-family="'Arial Black'" font-size="20" fill="#FFFFFF" text-anchor="middle">C</text>
+    <rect x="132" y="60" width="38" height="38" rx="4" fill="#F59E0B"/>
+    <text x="151" y="86" font-family="'Arial Black'" font-size="20" fill="#FFFFFF" text-anchor="middle">D</text>
+    <!-- Middle row -->
+    <rect x="22" y="16" width="38" height="38" rx="4" fill="#8B5CF6"/>
+    <text x="41" y="42" font-family="'Arial Black'" font-size="20" fill="#FFFFFF" text-anchor="middle">1</text>
+    <rect x="66" y="16" width="38" height="38" rx="4" fill="#EC4899"/>
+    <text x="85" y="42" font-family="'Arial Black'" font-size="20" fill="#FFFFFF" text-anchor="middle">2</text>
+    <rect x="110" y="16" width="38" height="38" rx="4" fill="#06B6D4"/>
+    <text x="129" y="42" font-family="'Arial Black'" font-size="20" fill="#FFFFFF" text-anchor="middle">3</text>
+    <!-- Top block -->
+    <rect x="66" y="-28" width="38" height="38" rx="4" fill="#F43F5E"/>
+    <text x="85" y="-2" font-family="'Arial Black'" font-size="20" fill="#FFFFFF" text-anchor="middle">★</text>
+  </g>
+  <!-- Wooden Toy Train -->
+  <g transform="translate(230, 330)">
+    <!-- Engine -->
+    <rect x="0" y="10" width="55" height="35" rx="6" fill="#F43F5E"/>
+    <rect x="30" y="-8" width="22" height="22" rx="4" fill="#3B82F6"/>
+    <rect x="8" y="0" width="10" height="12" fill="#F59E0B"/>
+    <circle cx="14" cy="45" r="9" fill="#1E293B"/>
+    <circle cx="40" cy="45" r="9" fill="#1E293B"/>
+    <!-- Hitch -->
+    <line x1="55" y1="28" x2="68" y2="28" stroke="#64748B" stroke-width="4"/>
+    <!-- Wagon 1 -->
+    <rect x="68" y="16" width="45" height="28" rx="5" fill="#10B981"/>
+    <circle cx="80" cy="45" r="8" fill="#1E293B"/>
+    <circle cx="102" cy="45" r="8" fill="#1E293B"/>
+    <!-- Hitch 2 -->
+    <line x1="113" y1="28" x2="124" y2="28" stroke="#64748B" stroke-width="4"/>
+    <!-- Wagon 2 -->
+    <rect x="124" y="16" width="45" height="28" rx="5" fill="#EAB308"/>
+    <circle cx="136" cy="45" r="8" fill="#1E293B"/>
+    <circle cx="158" cy="45" r="8" fill="#1E293B"/>
+  </g>
+  <!-- Two Toddlers Playing Happily -->
+  <g transform="translate(440, 190)">
+    <circle cx="40" cy="30" r="22" fill="#FED7AA"/>
+    <!-- Curly Hair -->
+    <path d="M20 25 Q40 5 60 25" stroke="#78350F" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="34" cy="30" r="2.5" fill="#1E293B"/>
+    <circle cx="46" cy="30" r="2.5" fill="#1E293B"/>
+    <path d="M36 38 Q40 43 44 38" stroke="#EF4444" stroke-width="2" fill="none"/>
+    <path d="M20 55 L60 55 L70 120 L10 120 Z" fill="#8B5CF6"/>
+  </g>
+</svg>

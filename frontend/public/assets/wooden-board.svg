@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="woodGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A16207"/>
+      <stop offset="50%" stop-color="#854D0E"/>
+      <stop offset="100%" stop-color="#713F12"/>
+    </linearGradient>
+    <filter id="boardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <!-- Hanging Ropes -->
+  <line x1="50" y1="0" x2="50" y2="25" stroke="#D97706" stroke-width="4" stroke-dasharray="2 3"/>
+  <line x1="290" y1="0" x2="290" y2="25" stroke="#D97706" stroke-width="4" stroke-dasharray="2 3"/>
+  <circle cx="50" cy="25" r="5" fill="#451A03"/>
+  <circle cx="290" cy="25" r="5" fill="#451A03"/>
+  <!-- Main Wood Plank -->
+  <g filter="url(#boardShadow)">
+    <rect x="15" y="20" width="310" height="70" rx="14" fill="url(#woodGrad)" stroke="#582900" stroke-width="4"/>
+    <!-- Wood grain lines -->
+    <path d="M25 40 Q100 36 200 42 T315 39" stroke="#582900" stroke-width="2" fill="none" opacity="0.6"/>
+    <path d="M25 65 Q130 68 230 62 T315 67" stroke="#582900" stroke-width="2" fill="none" opacity="0.6"/>
+    <!-- Screws/Nails in corners -->
+    <circle cx="32" cy="35" r="4" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+    <line x1="30" y1="35" x2="34" y2="35" stroke="#475569" stroke-width="1.5"/>
+    <circle cx="308" cy="35" r="4" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+    <line x1="306" y1="35" x2="310" y2="35" stroke="#475569" stroke-width="1.5"/>
+    <circle cx="32" cy="75" r="4" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+    <line x1="30" y1="75" x2="34" y2="75" stroke="#475569" stroke-width="1.5"/>
+    <circle cx="308" cy="75" r="4" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+    <line x1="306" y1="75" x2="310" y2="75" stroke="#475569" stroke-width="1.5"/>
+    <!-- Text: Dream Big Learn Big -->
+    <text x="170" y="55" font-family="'Fredoka', 'Comic Sans MS', cursive, sans-serif" font-weight="bold" font-size="22" fill="#FEF08A" text-anchor="middle" letter-spacing="1">
+      ★ DREAM BIG ★
+    </text>
+    <text x="170" y="78" font-family="'Fredoka', 'Comic Sans MS', cursive, sans-serif" font-weight="bold" font-size="19" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5">
+      LEARN BIG
+    </text>
+  </g>
+</svg>

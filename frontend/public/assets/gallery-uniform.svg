@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="uSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+    <linearGradient id="uBldg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#FDE047"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#uSky)" rx="20"/>
+  <!-- School Building in background -->
+  <g transform="translate(80, 40)">
+    <rect x="60" y="80" width="320" height="180" rx="8" fill="url(#uBldg)" stroke="#F59E0B" stroke-width="3"/>
+    <polygon points="50,80 220,10 390,80" fill="#EF4444"/>
+    <!-- Clock Tower -->
+    <circle cx="220" cy="50" r="22" fill="#FFFFFF" stroke="#991B1B" stroke-width="3"/>
+    <line x1="220" y1="50" x2="220" y2="36" stroke="#1E293B" stroke-width="2"/>
+    <line x1="220" y1="50" x2="230" y2="50" stroke="#1E293B" stroke-width="2"/>
+    <!-- Windows -->
+    <rect x="90" y="100" width="36" height="42" rx="4" fill="#38BDF8" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="150" y="100" width="36" height="42" rx="4" fill="#38BDF8" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="250" y="100" width="36" height="42" rx="4" fill="#38BDF8" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="310" y="100" width="36" height="42" rx="4" fill="#38BDF8" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- School Arch Door -->
+    <path d="M190 260 L190 190 Q220 170 250 190 L250 260 Z" fill="#78350F"/>
+  </g>
+  <!-- Grass ground -->
+  <path d="M-20 280 Q300 240 620 280 L620 450 L-20 450 Z" fill="#22C55E"/>
+  <!-- 4 Happy Uniform Students -->
+  <!-- Student 1 (Boy) -->
+  <g transform="translate(70, 180)">
+    <circle cx="35" cy="40" r="24" fill="#FED7AA"/>
+    <path d="M15 35 Q35 15 55 35" stroke="#1E293B" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="28" cy="38" r="2.5" fill="#1E293B"/>
+    <circle cx="42" cy="38" r="2.5" fill="#1E293B"/>
+    <path d="M30 48 Q35 53 40 48" stroke="#EF4444" stroke-width="2" fill="none"/>
+    <!-- Blue Uniform Shirt & Tie -->
+    <path d="M10 65 L60 65 L68 140 L2 140 Z" fill="#93C5FD"/>
+    <!-- Dark Blue Tie -->
+    <polygon points="32,65 38,65 40,110 35,118 30,110" fill="#1E3A8A"/>
+    <!-- Shorts -->
+    <rect x="12" y="140" width="46" height="45" rx="3" fill="#1E3A8A"/>
+    <!-- Thumbs up -->
+    <ellipse cx="65" cy="85" rx="6" ry="10" fill="#FED7AA"/>
+  </g>
+  <!-- Student 2 (Girl) -->
+  <g transform="translate(180, 190)">
+    <circle cx="35" cy="40" r="24" fill="#FED7AA"/>
+    <!-- Pigtails -->
+    <circle cx="8" cy="35" r="10" fill="#78350F"/>
+    <circle cx="62" cy="35" r="10" fill="#78350F"/>
+    <path d="M16 35 Q35 18 54 35" stroke="#78350F" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="28" cy="38" r="2.5" fill="#1E293B"/>
+    <circle cx="42" cy="38" r="2.5" fill="#1E293B"/>
+    <path d="M30 48 Q35 53 40 48" stroke="#EF4444" stroke-width="2" fill="none"/>
+    <!-- Uniform Pinafore dress -->
+    <path d="M10 65 L60 65 L70 145 L0 145 Z" fill="#93C5FD"/>
+    <polygon points="32,65 38,65 40,105 35,112 30,105" fill="#1E3A8A"/>
+    <!-- Blue Skirt -->
+    <path d="M8 120 L62 120 L72 175 L-2 175 Z" fill="#1E3A8A"/>
+    <!-- Holding yellow book -->
+    <rect x="42" y="80" width="25" height="35" rx="3" fill="#FBBF24" stroke="#D97706" stroke-width="2"/>
+  </g>
+  <!-- Student 3 (Boy) -->
+  <g transform="translate(310, 185)">
+    <circle cx="35" cy="40" r="24" fill="#FDE68A"/>
+    <path d="M15 32 Q35 15 55 32" stroke="#78350F" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="28" cy="38" r="2.5" fill="#1E293B"/>
+    <circle cx="42" cy="38" r="2.5" fill="#1E293B"/>
+    <path d="M30 48 Q35 53 40 48" stroke="#EF4444" stroke-width="2" fill="none"/>
+    <path d="M10 65 L60 65 L68 140 L2 140 Z" fill="#93C5FD"/>
+    <polygon points="32,65 38,65 40,110 35,118 30,110" fill="#1E3A8A"/>
+    <rect x="12" y="140" width="46" height="45" rx="3" fill="#1E3A8A"/>
+    <!-- Thumbs up -->
+    <ellipse cx="6" cy="85" rx="6" ry="10" fill="#FDE68A"/>
+  </g>
+  <!-- Student 4 (Girl) -->
+  <g transform="translate(430, 190)">
+    <circle cx="35" cy="40" r="24" fill="#FED7AA"/>
+    <!-- Headband & hair -->
+    <path d="M10 38 Q35 10 60 38" stroke="#FFFFFF" stroke-width="5" fill="none"/>
+    <path d="M14 36 Q35 16 56 36" stroke="#1E293B" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="28" cy="38" r="2.5" fill="#1E293B"/>
+    <circle cx="42" cy="38" r="2.5" fill="#1E293B"/>
+    <path d="M30 48 Q35 53 40 48" stroke="#EF4444" stroke-width="2" fill="none"/>
+    <path d="M10 65 L60 65 L70 145 L0 145 Z" fill="#93C5FD"/>
+    <polygon points="32,65 38,65 40,105 35,112 30,105" fill="#1E3A8A"/>
+    <path d="M8 120 L62 120 L72 175 L-2 175 Z" fill="#1E3A8A"/>
+    <!-- Holding pink book -->
+    <rect x="5" y="80" width="25" height="35" rx="3" fill="#F472B6" stroke="#DB2777" stroke-width="2"/>
+  </g>
+</svg>

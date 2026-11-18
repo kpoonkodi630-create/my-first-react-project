@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="pSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+    <linearGradient id="pGrass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+    <linearGradient id="slideGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F43F5E"/>
+      <stop offset="100%" stop-color="#BE123C"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#pSky)" rx="20"/>
+  <!-- Big Happy Sun -->
+  <circle cx="80" cy="80" r="40" fill="#FBBF24"/>
+  <circle cx="80" cy="80" r="48" fill="#FDE68A" opacity="0.4"/>
+  <!-- Clouds -->
+  <ellipse cx="280" cy="70" rx="50" ry="25" fill="#FFFFFF" opacity="0.9"/>
+  <ellipse cx="320" cy="65" rx="35" ry="20" fill="#FFFFFF" opacity="0.9"/>
+  <ellipse cx="490" cy="90" rx="40" ry="20" fill="#FFFFFF" opacity="0.85"/>
+  <!-- Lush Green Hills -->
+  <path d="M-20 280 Q180 230 380 260 T620 250 L620 450 L-20 450 Z" fill="#86EFAC"/>
+  <path d="M-20 310 Q220 260 440 290 T620 280 L620 450 L-20 450 Z" fill="url(#pGrass)"/>
+  <!-- Trees in background -->
+  <g transform="translate(50, 180)">
+    <rect x="25" y="50" width="14" height="60" fill="#78350F"/>
+    <circle cx="32" cy="40" r="35" fill="#15803D"/>
+    <circle cx="15" cy="50" r="25" fill="#16A34A"/>
+    <circle cx="50" cy="50" r="25" fill="#22C55E"/>
+  </g>
+  <g transform="translate(500, 170)">
+    <rect x="25" y="50" width="14" height="60" fill="#78350F"/>
+    <circle cx="32" cy="40" r="35" fill="#15803D"/>
+    <circle cx="15" cy="50" r="25" fill="#16A34A"/>
+    <circle cx="50" cy="50" r="25" fill="#22C55E"/>
+  </g>
+  <!-- Playground Slide -->
+  <g transform="translate(130, 140)">
+    <!-- Tower -->
+    <rect x="30" y="40" width="60" height="170" fill="#F59E0B" rx="4"/>
+    <polygon points="15,40 60,-5 105,40" fill="#EF4444"/>
+    <!-- Ladder -->
+    <line x1="20" y1="210" x2="30" y2="70" stroke="#3B82F6" stroke-width="6"/>
+    <line x1="20" y1="95" x2="30" y2="95" stroke="#CBD5E1" stroke-width="4"/>
+    <line x1="22" y1="125" x2="29" y2="125" stroke="#CBD5E1" stroke-width="4"/>
+    <line x1="24" y1="155" x2="28" y2="155" stroke="#CBD5E1" stroke-width="4"/>
+    <line x1="25" y1="185" x2="27" y2="185" stroke="#CBD5E1" stroke-width="4"/>
+    <!-- Chute / Slide -->
+    <path d="M85 70 Q130 90 190 180 Q220 220 250 215" fill="none" stroke="#F43F5E" stroke-width="32" stroke-linecap="round"/>
+    <path d="M85 70 Q130 90 190 180 Q220 220 250 215" fill="none" stroke="#FB7185" stroke-width="24" stroke-linecap="round"/>
+    <!-- Support leg -->
+    <line x1="160" y1="140" x2="160" y2="210" stroke="#64748B" stroke-width="5"/>
+    <!-- Child sliding down with arms up! -->
+    <g transform="translate(160, 110)">
+      <circle cx="20" cy="15" r="14" fill="#FED7AA"/>
+      <path d="M10 10 Q20 2 30 10" stroke="#78350F" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="16" cy="14" r="2" fill="#1E293B"/>
+      <circle cx="24" cy="14" r="2" fill="#1E293B"/>
+      <path d="M17 21 Q20 25 23 21" stroke="#EF4444" stroke-width="2" fill="none"/>
+      <!-- Body sliding -->
+      <rect x="10" y="28" width="22" height="25" rx="5" fill="#3B82F6" transform="rotate(35 20 35)"/>
+      <!-- Arms up excitedly -->
+      <line x1="10" y1="32" x2="-2" y2="16" stroke="#FED7AA" stroke-width="4" stroke-linecap="round"/>
+      <line x1="28" y1="32" x2="38" y2="16" stroke="#FED7AA" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- Playground Swing Set on the right -->
+  <g transform="translate(400, 160)">
+    <!-- A-frame posts -->
+    <line x1="20" y1="190" x2="60" y2="30" stroke="#8B5CF6" stroke-width="8" stroke-linecap="round"/>
+    <line x1="160" y1="190" x2="120" y2="30" stroke="#8B5CF6" stroke-width="8" stroke-linecap="round"/>
+    <!-- Top bar -->
+    <line x1="40" y1="30" x2="140" y2="30" stroke="#7C3AED" stroke-width="10" stroke-linecap="round"/>
+    <!-- Chains -->
+    <line x1="75" y1="35" x2="70" y2="135" stroke="#94A3B8" stroke-width="3"/>
+    <line x1="105" y1="35" x2="100" y2="135" stroke="#94A3B8" stroke-width="3"/>
+    <!-- Seat -->
+    <rect x="62" y="135" width="46" height="8" rx="3" fill="#F59E0B"/>
+    <!-- Happy Girl swinging -->
+    <g transform="translate(68, 85)">
+      <circle cx="18" cy="15" r="14" fill="#FED7AA"/>
+      <!-- Pigtails flying -->
+      <ellipse cx="2" cy="14" rx="7" ry="5" fill="#B45309"/>
+      <ellipse cx="34" cy="14" rx="7" ry="5" fill="#B45309"/>
+      <circle cx="14" cy="14" r="2" fill="#1E293B"/>
+      <circle cx="22" cy="14" r="2" fill="#1E293B"/>
+      <path d="M15 21 Q18 25 21 21" stroke="#EF4444" stroke-width="2" fill="none"/>
+      <rect x="7" y="28" width="22" height="24" rx="4" fill="#EC4899"/>
+    </g>
+  </g>
+  <!-- Colorful soccer ball on grass -->
+  <circle cx="100" cy="380" r="16" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+  <polygon points="100,372 106,378 103,386 97,386 94,378" fill="#1E293B"/>
+</svg>
