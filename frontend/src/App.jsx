@@ -50,6 +50,7 @@ function App() {
         onOpenLogin={() => setLoginModalOpen(true)}
         onOpenEnroll={() => handleOpenEnroll('playschool')}
       />
+      
 
       <main className="main-content-flow">
         {/* 2. Hero Section */}

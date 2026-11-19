@@ -6,26 +6,22 @@ export default function About({ onOpenAbout }) {
     <section id="about" className="about-section">
       <div className="container">
         <div className="about-grid">
-          {/* Left Column: School Building Image */}
+          {/* Left Column: School Campus Real Photograph */}
           <div className="about-image-column">
             <div className="about-image-card">
               <img 
                 src="/assets/school-building.jpg" 
-                alt="Little Champs Kids School Building Campus" 
+                alt="Genuine photograph of Little Champs Kids School Campus" 
                 className="about-building-img"
+                onError={(e) => {
+                  e.target.src = '/assets/classroom-studying.jpg';
+                }}
               />
-              <div className="about-image-glow"></div>
               
-              {/* Floating Experience Badge */}
+              {/* Static Experience Badge */}
               <div className="about-experience-badge">
                 <span className="exp-number">25+</span>
-                <span className="exp-text">Years of Trusted Education</span>
-              </div>
-
-              {/* Decorative mini badge */}
-              <div className="about-safety-badge">
-                <span className="safety-icon">🛡️</span>
-                <span>100% Child-Safe Campus</span>
+                <span className="exp-text">Years of Trusted Schooling</span>
               </div>
             </div>
           </div>
@@ -33,7 +29,7 @@ export default function About({ onOpenAbout }) {
           {/* Right Column: About Content */}
           <div className="about-content-column">
             <div className="about-badge">
-              <span>🌟 Nurturing Future Champions</span>
+              <span>About Little Champs</span>
             </div>
 
             <h2 className="about-title">
@@ -45,7 +41,7 @@ export default function About({ onOpenAbout }) {
             </p>
 
             <p className="about-secondary-text">
-              Founded on the belief that early childhood education lays the foundation for lifelong success, our school combines playful discovery, foundational academics, and social-emotional growth to help every toddler flourish with confidence and joy.
+              Founded on the belief that early childhood education lays the foundation for lifelong success, our school combines playful discovery, foundational academics, and social-emotional growth to help every student flourish with confidence and character.
             </p>
 
             {/* Feature Checklist */}
@@ -86,14 +82,10 @@ export default function About({ onOpenAbout }) {
             {/* Know More Action Button */}
             <div className="about-action-wrapper">
               <button 
-                className="btn-primary-purple about-know-more-btn"
+                className="btn-primary-navy about-know-more-btn"
                 onClick={onOpenAbout}
               >
-                <span>Know More</span>
-                <svg className="btn-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
+                Know More
               </button>
             </div>
           </div>

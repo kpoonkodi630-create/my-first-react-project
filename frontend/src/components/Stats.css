@@ -1,103 +1,74 @@
-/* School Statistics Section */
+/* School Statistics Section - Clean Professional School Styling */
 .stats-section {
-  padding: 40px 0 60px 0;
+  padding: 48px 0;
   background-color: #FFFFFF;
-  position: relative;
-  z-index: 10;
+  border-bottom: 1px solid var(--border-light);
 }
 
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 24px;
+  gap: 20px;
 }
 
 .stat-card {
   border-radius: var(--radius-lg);
-  padding: 30px 24px;
+  padding: 24px 20px;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
-  position: relative;
-  overflow: hidden;
-  border: 2px solid transparent;
+  border: 1px solid var(--border-light);
+  background-color: #FFFFFF;
 }
 
-.stat-card:hover {
-  transform: translateY(-8px) scale(1.02);
-  box-shadow: 0 16px 32px rgba(91, 44, 111, 0.12);
-}
-
-/* Card 1: Light Blue */
+/* Card Themes in Navy, Light Blue, Soft Pink, Warm Amber */
 .stat-theme-blue {
-  background-color: #E0F2FE;
-  border-color: #BAE6FD;
+  background-color: var(--sky-blue-soft);
+  border-color: var(--sky-blue-border);
 }
 .stat-theme-blue .stat-number {
-  color: #0284C7;
-}
-.stat-theme-blue .stat-icon-wrapper {
-  background: #FFFFFF;
-  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.15);
+  color: var(--sky-blue);
 }
 
-/* Card 2: Light Yellow */
 .stat-theme-yellow {
-  background-color: #FEF9C3;
-  border-color: #FDE68A;
+  background-color: var(--yellow-light);
+  border-color: var(--yellow-border);
 }
 .stat-theme-yellow .stat-number {
-  color: #D97706;
-}
-.stat-theme-yellow .stat-icon-wrapper {
-  background: #FFFFFF;
-  box-shadow: 0 4px 12px rgba(217, 119, 6, 0.15);
+  color: var(--yellow-primary);
 }
 
-/* Card 3: Light Purple */
-.stat-theme-purple {
-  background-color: #F3E8FF;
-  border-color: #E9D5FF;
+.stat-theme-purple,
+.stat-theme-navy {
+  background-color: var(--navy-soft);
+  border-color: var(--navy-border);
 }
-.stat-theme-purple .stat-number {
-  color: #7E22CE;
-}
-.stat-theme-purple .stat-icon-wrapper {
-  background: #FFFFFF;
-  box-shadow: 0 4px 12px rgba(126, 34, 206, 0.15);
+.stat-theme-purple .stat-number,
+.stat-theme-navy .stat-number {
+  color: var(--navy-primary);
 }
 
-/* Card 4: Light Pink */
 .stat-theme-pink {
-  background-color: #FFE4E6;
-  border-color: #FECDD3;
+  background-color: var(--pink-soft);
+  border-color: var(--pink-border);
 }
 .stat-theme-pink .stat-number {
-  color: #E11D48;
-}
-.stat-theme-pink .stat-icon-wrapper {
-  background: #FFFFFF;
-  box-shadow: 0 4px 12px rgba(225, 29, 72, 0.15);
+  color: var(--pink-primary);
 }
 
-/* Icon Wrapper */
+/* Icon Wrapper - Static */
 .stat-icon-wrapper {
-  width: 72px;
-  height: 72px;
+  width: 58px;
+  height: 58px;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 18px;
+  margin-bottom: 14px;
   padding: 10px;
-  transition: transform 0.3s ease;
-}
-
-.stat-card:hover .stat-icon-wrapper {
-  transform: scale(1.1) rotate(5deg);
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-light);
 }
 
 .stat-icon-img {
@@ -110,29 +81,29 @@
 .stat-info {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 3px;
 }
 
 .stat-number {
   font-family: var(--font-heading);
-  font-size: 2.5rem;
-  font-weight: 700;
+  font-size: 2.2rem;
+  font-weight: 800;
   line-height: 1;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 
 .stat-label {
   font-family: var(--font-heading);
-  font-size: 1.15rem;
+  font-size: 1.05rem;
   font-weight: 700;
   color: var(--text-heading);
-  line-height: 1.2;
+  line-height: 1.25;
 }
 
 .stat-subtitle {
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   color: var(--text-muted);
-  font-weight: 600;
+  font-weight: 500;
   margin-top: 4px;
 }
 
@@ -140,21 +111,21 @@
 @media (max-width: 1024px) {
   .stats-grid {
     grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+    gap: 16px;
   }
 }
 
 @media (max-width: 580px) {
   .stats-grid {
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 14px;
   }
 
   .stat-card {
-    padding: 24px 20px;
+    padding: 20px 16px;
   }
 
   .stat-number {
-    font-size: 2.2rem;
+    font-size: 2rem;
   }
 }

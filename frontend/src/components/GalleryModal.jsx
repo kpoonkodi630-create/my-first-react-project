@@ -11,66 +11,80 @@ export default function GalleryModal({ isOpen, onClose, initialIndex = 0 }) {
   const fullGallery = [
     {
       id: 1,
-      title: 'Playing with Toys & Blocks',
-      category: 'playtime',
-      image: '/assets/kids-play.jpg',
-      desc: 'Developing spatial reasoning, collaboration and fine motor coordination through colorful building toys.'
+      title: 'Classroom Study Session',
+      category: 'classroom',
+      image: '/assets/classroom-studying.jpg',
+      desc: 'Indian school children actively learning together in a disciplined, joyful classroom environment.'
     },
     {
       id: 2,
-      title: 'Creative Classroom Activities',
-      category: 'classroom',
-      image: '/assets/gallery-classroom.svg',
-      desc: 'Hands-on paper craft, finger painting, letter recognition and cheerful group problem solving.'
+      title: 'Kids on the School Playground',
+      category: 'playtime',
+      image: '/assets/playground-play.jpg',
+      desc: 'Students enjoying active outdoor playtime and sports fostering physical fitness, collaboration and agility.'
     },
     {
       id: 3,
-      title: 'Students in School Uniforms',
-      category: 'campus',
-      image: '/assets/hero-kids.jpg',
-      desc: 'Smart, proud and radiant young champs geared up in their classic navy blue uniforms ready to excel.'
+      title: 'Teacher Guiding Students',
+      category: 'classroom',
+      image: '/assets/teacher-teaching.jpg',
+      desc: 'Attentive, qualified school teachers imparting lessons with care, empathy, and personalized guidance.'
     },
     {
       id: 4,
-      title: 'School Transportation Bus',
-      category: 'transport',
-      image: '/assets/gallery-bus.svg',
-      desc: 'GPS-tracked, speed-regulated school buses accompanied by gentle caretakers and strict safety protocols.'
+      title: 'Children in School Library',
+      category: 'library',
+      image: '/assets/library-reading.jpg',
+      desc: 'Young learners exploring storybooks, picture encyclopedias, and literature in our quiet reading corner.'
     },
     {
       id: 5,
-      title: 'Learning with Teachers',
-      category: 'classroom',
-      image: '/assets/gallery-teacher.svg',
-      desc: 'Affectionate guidance, interactive story reading sessions and phonics adventures with nurturing educators.'
+      title: 'Arts & Crafts Activity',
+      category: 'activities',
+      image: '/assets/arts-crafts.jpg',
+      desc: 'Children participating in drawing, coloring, and creative craft sessions that unlock creative imagination.'
     },
     {
       id: 6,
-      title: 'Joyful Playground Play',
-      category: 'playtime',
-      image: '/assets/gallery-playground.svg',
-      desc: 'Sunshine, green lawns, custom toddler slides and swings fostering gross motor agility and team sports.'
+      title: 'School Co-Curricular Activities',
+      category: 'activities',
+      image: '/assets/school-activities.jpg',
+      desc: 'Group participation in school events, moral instruction, morning assembly, and team exercises.'
     },
     {
       id: 7,
-      title: 'Campus Front Welcome',
+      title: 'Students in School Uniforms',
       category: 'campus',
-      image: '/assets/school-building.jpg',
-      desc: 'Modern, vibrant architecture featuring sunlit classrooms, CCTV surveillance and gated security.'
+      image: '/assets/hero-indian-kids.jpg',
+      desc: 'Indian school students in neat uniforms, showcasing discipline, pride, and belonging at Little Champs.'
     },
     {
       id: 8,
-      title: 'Early Childhood Toy Playroom',
-      category: 'playtime',
-      image: '/assets/gallery-toys.svg',
-      desc: 'Specially designed soft-cushioned playroom equipped with non-toxic wooden puzzles and teddy bears.'
+      title: 'Safe School Transportation',
+      category: 'transport',
+      image: '/assets/school-bus.jpg',
+      desc: 'Comfortable, GPS-enabled school transport buses with verified attendants for safe daily commutes.'
     },
     {
       id: 9,
-      title: 'Little Champs Assemble',
+      title: 'Primary Grade Learning',
+      category: 'classroom',
+      image: '/assets/classroom-elementary.jpg',
+      desc: 'Foundational mathematics, language skills, science concepts, and interactive blackboard lessons.'
+    },
+    {
+      id: 10,
+      title: 'Early Childhood Toy Playroom',
+      category: 'playtime',
+      image: '/assets/kids-play.jpg',
+      desc: 'Toddlers developing tactile and cognitive motor skills using non-toxic educational toys and blocks.'
+    },
+    {
+      id: 11,
+      title: 'School Campus & Facilities',
       category: 'campus',
-      image: '/assets/gallery-uniform.svg',
-      desc: 'Morning prayers, national anthem, theme presentations and star student badge awards.'
+      image: '/assets/school-building.jpg',
+      desc: 'Secure, clean, well-ventilated campus building with dedicated play zones, classrooms, and CCTV coverage.'
     }
   ];
 
@@ -102,10 +116,10 @@ export default function GalleryModal({ isOpen, onClose, initialIndex = 0 }) {
         {!lightboxActive ? (
           <>
             <div className="gallery-modal-header">
-              <span className="gallery-badge-top">📸 PHOTO ARCHIVES</span>
-              <h3 className="gallery-modal-title">Little Champs Complete Gallery</h3>
+              <span className="gallery-badge-top">REAL SCHOOL PHOTOGRAPHS</span>
+              <h3 className="gallery-modal-title">Little Champs School Gallery</h3>
               <p className="gallery-modal-subtitle">
-                Explore every chapter of fun, curiosity and friendships at our Sivakasi campus.
+                Authentic photographic records of students, teachers, classrooms, libraries, and campus life.
               </p>
             </div>
 
@@ -115,35 +129,47 @@ export default function GalleryModal({ isOpen, onClose, initialIndex = 0 }) {
                 className={`cat-btn ${selectedCategory === 'all' ? 'active' : ''}`}
                 onClick={() => setSelectedCategory('all')}
               >
-                All Moments ({fullGallery.length})
+                All Photos ({fullGallery.length})
               </button>
               <button 
                 className={`cat-btn ${selectedCategory === 'classroom' ? 'active' : ''}`}
                 onClick={() => setSelectedCategory('classroom')}
               >
-                🎨 Classroom & Art
+                Classroom & Study
               </button>
               <button 
                 className={`cat-btn ${selectedCategory === 'playtime' ? 'active' : ''}`}
                 onClick={() => setSelectedCategory('playtime')}
               >
-                ⚽ Play & Sports
+                Playground & Games
+              </button>
+              <button 
+                className={`cat-btn ${selectedCategory === 'library' ? 'active' : ''}`}
+                onClick={() => setSelectedCategory('library')}
+              >
+                Library & Reading
+              </button>
+              <button 
+                className={`cat-btn ${selectedCategory === 'activities' ? 'active' : ''}`}
+                onClick={() => setSelectedCategory('activities')}
+              >
+                Arts & Activities
               </button>
               <button 
                 className={`cat-btn ${selectedCategory === 'campus' ? 'active' : ''}`}
                 onClick={() => setSelectedCategory('campus')}
               >
-                🏫 Campus Life
+                Campus Life
               </button>
               <button 
                 className={`cat-btn ${selectedCategory === 'transport' ? 'active' : ''}`}
                 onClick={() => setSelectedCategory('transport')}
               >
-                🚌 Transport
+                School Bus
               </button>
             </div>
 
-            {/* Grid of Photos */}
+            {/* Grid of Real Photos */}
             <div className="gallery-modal-grid">
               {filteredPhotos.map((photo, index) => (
                 <div 
@@ -157,10 +183,9 @@ export default function GalleryModal({ isOpen, onClose, initialIndex = 0 }) {
                       alt={photo.title}
                       loading="lazy" 
                     />
-                    <div className="item-overlay">
-                      <span className="zoom-icon">🔍</span>
-                      <h5>{photo.title}</h5>
-                      <small>{photo.category.toUpperCase()}</small>
+                    <div className="item-caption-bar">
+                      <h5 className="item-title">{photo.title}</h5>
+                      <span className="item-cat-label">{photo.category.toUpperCase()}</span>
                     </div>
                   </div>
                 </div>
@@ -171,11 +196,11 @@ export default function GalleryModal({ isOpen, onClose, initialIndex = 0 }) {
           /* Lightbox View */
           <div className="lightbox-view">
             <button className="btn-back-to-grid" onClick={() => setLightboxActive(false)}>
-              ← Back to Grid
+              ← Back to Gallery Grid
             </button>
 
             <div className="lightbox-main-stage">
-              <button className="lightbox-nav-btn prev" onClick={handlePrev}>
+              <button className="lightbox-nav-btn prev" onClick={handlePrev} aria-label="Previous image">
                 ‹
               </button>
 
@@ -187,7 +212,7 @@ export default function GalleryModal({ isOpen, onClose, initialIndex = 0 }) {
                 />
               </div>
 
-              <button className="lightbox-nav-btn next" onClick={handleNext}>
+              <button className="lightbox-nav-btn next" onClick={handleNext} aria-label="Next image">
                 ›
               </button>
             </div>

@@ -1,15 +1,15 @@
-/* About Our School Section */
+/* About Our School Section - Clean Professional School Styling */
 .about-section {
   padding: 80px 0;
-  background-color: var(--bg-section);
-  position: relative;
+  background-color: #FFFFFF;
+  border-bottom: 1px solid var(--border-light);
 }
 
 .about-grid {
   display: grid;
-  grid-template-columns: 1fr 1.08fr;
+  grid-template-columns: 1fr 1.15fr;
   align-items: center;
-  gap: 50px;
+  gap: 48px;
 }
 
 /* Left Image Column */
@@ -19,88 +19,50 @@
 
 .about-image-card {
   position: relative;
+  background-color: #FFFFFF;
   border-radius: var(--radius-xl);
-  overflow: visible;
-  box-shadow: 0 20px 40px rgba(91, 44, 111, 0.12);
-  border: 8px solid #FFFFFF;
-  background: #FFFFFF;
-  border-radius: 30px;
+  padding: 10px;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-md);
 }
 
 .about-building-img {
   width: 100%;
-  height: 440px;
+  height: 420px;
   object-fit: cover;
-  border-radius: 22px;
+  border-radius: var(--radius-lg);
   display: block;
-  transition: transform 0.4s ease;
 }
 
-.about-image-card:hover .about-building-img {
-  transform: scale(1.02);
-}
-
-.about-image-glow {
-  position: absolute;
-  inset: 0;
-  border-radius: 22px;
-  background: linear-gradient(180deg, transparent 70%, rgba(91, 44, 111, 0.2) 100%);
-  pointer-events: none;
-}
-
-/* Floating Experience Badge */
+/* Static Experience Badge */
 .about-experience-badge {
   position: absolute;
-  bottom: -22px;
-  left: 20px;
-  background: linear-gradient(135deg, var(--purple-light), var(--purple-primary));
+  bottom: 24px;
+  left: 24px;
+  background-color: var(--navy-primary);
   color: #FFFFFF;
-  padding: 14px 22px;
-  border-radius: 20px;
+  padding: 12px 20px;
+  border-radius: var(--radius-md);
   display: flex;
   align-items: center;
   gap: 12px;
-  box-shadow: 0 10px 25px rgba(91, 44, 111, 0.3);
-  border: 3px solid #FFFFFF;
-  z-index: 5;
+  box-shadow: var(--shadow-md);
+  border: 2px solid #FFFFFF;
 }
 
 .exp-number {
   font-family: var(--font-heading);
-  font-size: 2.2rem;
-  font-weight: 700;
+  font-size: 2rem;
+  font-weight: 800;
   line-height: 1;
-  color: var(--yellow-primary);
+  color: #FDE047;
 }
 
 .exp-text {
-  font-size: 0.88rem;
+  font-size: 0.84rem;
   font-weight: 700;
-  max-width: 120px;
+  max-width: 130px;
   line-height: 1.25;
-}
-
-/* Floating Safety Badge */
-.about-safety-badge {
-  position: absolute;
-  top: 20px;
-  right: -15px;
-  background: #FFFFFF;
-  color: var(--purple-primary);
-  padding: 8px 16px;
-  border-radius: var(--radius-pill);
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
-  font-weight: 700;
-  font-size: 0.85rem;
-  border: 2px solid #E0F2FE;
-  z-index: 5;
-}
-
-.safety-icon {
-  font-size: 1.1rem;
 }
 
 /* Right Content Column */
@@ -112,34 +74,36 @@
 
 .about-badge {
   display: inline-block;
-  padding: 6px 16px;
-  background: var(--purple-soft);
-  color: var(--purple-primary);
+  padding: 5px 14px;
+  background-color: var(--sky-blue-light);
+  color: var(--navy-primary);
+  border: 1px solid var(--sky-blue-border);
   border-radius: var(--radius-pill);
-  font-size: 0.88rem;
+  font-size: 0.85rem;
   font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
   margin-bottom: 14px;
 }
 
 .about-title {
-  font-size: 2.8rem;
-  font-weight: 700;
-  color: var(--purple-primary);
-  margin-bottom: 18px;
-  line-height: 1.15;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--navy-dark);
+  margin-bottom: 16px;
+  line-height: 1.2;
 }
 
 .about-main-text {
-  font-family: var(--font-heading);
-  font-size: 1.25rem;
+  font-size: 1.15rem;
   font-weight: 600;
   color: var(--pink-primary);
   margin-bottom: 14px;
-  line-height: 1.45;
+  line-height: 1.5;
 }
 
 .about-secondary-text {
-  font-size: 1.02rem;
+  font-size: 1rem;
   color: var(--text-body);
   margin-bottom: 24px;
   line-height: 1.65;
@@ -150,7 +114,7 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 16px;
-  margin-bottom: 32px;
+  margin-bottom: 28px;
   width: 100%;
 }
 
@@ -158,29 +122,22 @@
   display: flex;
   align-items: flex-start;
   gap: 12px;
-  background: #FFFFFF;
+  background-color: var(--sky-blue-soft);
   padding: 14px;
-  border-radius: 16px;
-  box-shadow: 0 4px 12px rgba(91, 44, 111, 0.04);
-  border: 1px solid #F3E8FF;
-  transition: transform 0.25s ease;
-}
-
-.about-feature-item:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(91, 44, 111, 0.08);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--sky-blue-border);
 }
 
 .feature-check-icon {
-  width: 24px;
-  height: 24px;
+  width: 22px;
+  height: 22px;
   border-radius: 50%;
-  background: var(--green-primary);
+  background-color: var(--green-primary);
   color: #FFFFFF;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 700;
   flex-shrink: 0;
   margin-top: 2px;
@@ -189,12 +146,12 @@
 .about-feature-item strong {
   display: block;
   font-size: 0.92rem;
-  color: var(--purple-primary);
+  color: var(--navy-primary);
   margin-bottom: 2px;
 }
 
 .about-feature-item p {
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   color: var(--text-muted);
   line-height: 1.35;
 }
@@ -205,32 +162,24 @@
 }
 
 .about-know-more-btn {
-  font-size: 1.05rem;
-  padding: 13px 32px;
-}
-
-.btn-arrow {
-  transition: transform 0.25s ease;
-}
-
-.about-know-more-btn:hover .btn-arrow {
-  transform: translateX(4px);
+  font-size: 1rem;
+  padding: 12px 30px;
 }
 
 /* Responsive */
 @media (max-width: 992px) {
   .about-grid {
     grid-template-columns: 1fr;
-    gap: 50px;
+    gap: 40px;
   }
 
   .about-image-card {
-    max-width: 540px;
+    max-width: 520px;
     margin: 0 auto;
   }
 
   .about-building-img {
-    height: 360px;
+    height: 340px;
   }
 
   .about-content-column {
@@ -245,11 +194,11 @@
 
 @media (max-width: 600px) {
   .about-title {
-    font-size: 2.2rem;
+    font-size: 2rem;
   }
 
   .about-main-text {
-    font-size: 1.15rem;
+    font-size: 1.05rem;
   }
 
   .about-features-grid {
@@ -257,16 +206,16 @@
   }
 
   .about-building-img {
-    height: 280px;
+    height: 260px;
   }
 
   .about-experience-badge {
-    bottom: -15px;
-    left: 10px;
-    padding: 10px 16px;
+    bottom: 16px;
+    left: 16px;
+    padding: 10px 14px;
   }
 
   .exp-number {
-    font-size: 1.7rem;
+    font-size: 1.6rem;
   }
 }

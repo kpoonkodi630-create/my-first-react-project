@@ -17,46 +17,10 @@ export default function Hero({ onOpenEnroll }) {
 
   return (
     <section id="home" className="hero-section">
-      {/* Cartoon Background Elements */}
-      <div className="hero-bg-decorations">
-        {/* Cartoon Sun */}
-        <div className="cartoon-sun">
-          <div className="sun-core"></div>
-          <div className="sun-ray ray-1"></div>
-          <div className="sun-ray ray-2"></div>
-          <div className="sun-ray ray-3"></div>
-          <div className="sun-ray ray-4"></div>
-        </div>
-
-        {/* Floating Clouds */}
-        <div className="cartoon-cloud cloud-1">
-          <div className="cloud-bubble cb-1"></div>
-          <div className="cloud-bubble cb-2"></div>
-          <div className="cloud-bubble cb-3"></div>
-        </div>
-        <div className="cartoon-cloud cloud-2">
-          <div className="cloud-bubble cb-1"></div>
-          <div className="cloud-bubble cb-2"></div>
-          <div className="cloud-bubble cb-3"></div>
-        </div>
-        <div className="cartoon-cloud cloud-3">
-          <div className="cloud-bubble cb-1"></div>
-          <div className="cloud-bubble cb-2"></div>
-        </div>
-
-        {/* Floating Sparkles & Butterflies */}
-        <div className="floating-item butterfly-1">🦋</div>
-        <div className="floating-item butterfly-2">🦋</div>
-        <div className="floating-item star-1">⭐</div>
-        <div className="floating-item star-2">✨</div>
-        <div className="floating-item balloon-1">🎈</div>
-      </div>
-
       <div className="container hero-container">
         {/* Left Side Content */}
         <div className="hero-content">
           <div className="hero-badge">
-            <span className="badge-sparkle">✨</span>
             <span>Welcome to</span>
           </div>
 
@@ -70,8 +34,8 @@ export default function Hero({ onOpenEnroll }) {
           </p>
 
           <p className="hero-description">
-            Where curiosity turns into creativity and tiny steps lead to giant dreams. 
-            Providing a vibrant, loving and joyful foundational education for young learners.
+            Providing a caring, secure, and inspiring educational environment for early learners in India. 
+            We focus on holistic foundational development, values, creative curiosity, and academic readiness.
           </p>
 
           <div className="hero-buttons">
@@ -79,16 +43,14 @@ export default function Hero({ onOpenEnroll }) {
               className="btn-primary-pink hero-btn-enroll"
               onClick={onOpenEnroll}
             >
-              <span>Enroll Now</span>
-              <span className="btn-icon">🚀</span>
+              Enroll Now
             </button>
 
             <button 
-              className="btn-outline-purple hero-btn-learn"
+              className="btn-outline-navy hero-btn-learn"
               onClick={scrollToAbout}
             >
-              <span>Learn More</span>
-              <span className="btn-icon">📖</span>
+              Learn More
             </button>
           </div>
 
@@ -99,66 +61,45 @@ export default function Hero({ onOpenEnroll }) {
               <span>Admissions Open 2026-27</span>
             </div>
             <div className="feature-pill">
-              <span className="pill-dot purple"></span>
-              <span>Play-Way Method</span>
+              <span className="pill-dot blue"></span>
+              <span>Activity-Based Curriculum</span>
             </div>
             <div className="feature-pill">
               <span className="pill-dot pink"></span>
-              <span>Safe Campus</span>
+              <span>100% Safe Campus</span>
             </div>
           </div>
         </div>
 
-        {/* Right Side Image & Wooden Board */}
+        {/* Right Side Real Photograph */}
         <div className="hero-visual">
           <div className="hero-card-frame">
-            {/* Wooden Board - Dream Big Learn Big */}
-            <div className="wooden-board-container floating-element">
-              <img 
-                src="/assets/wooden-board.svg" 
-                alt="Dream Big Learn Big Wooden Board" 
-                className="wooden-board-img"
-              />
-            </div>
-
-            {/* Main Kids Illustration/Photo */}
+            {/* Real Indian School Children Photograph */}
             <div className="hero-img-wrapper">
               <img 
-                src="/assets/hero-kids.jpg" 
-                alt="Happy school children wearing blue uniforms at Little Champs Kids School" 
+                src="/assets/hero-indian-kids.jpg" 
+                alt="Genuine photograph of Indian school children in uniforms smiling at Little Champs Kids School" 
                 className="hero-main-img"
+                onError={(e) => {
+                  e.target.src = '/assets/classroom-studying.jpg';
+                }}
               />
-              <div className="hero-img-overlay-glow"></div>
             </div>
 
-            {/* Corner Badges */}
-            <div className="hero-floating-badge badge-fun">
-              <span className="badge-emoji">🎉</span>
-              <div>
-                <strong>100% Fun</strong>
-                <small>Joyful Learning</small>
+            {/* Static Highlights Box Below Image */}
+            <div className="hero-card-meta">
+              <div className="meta-item">
+                <span className="meta-title">Safe & Caring</span>
+                <span className="meta-desc">Nurturing preschool environment</span>
               </div>
-            </div>
-
-            <div className="hero-floating-badge badge-activities">
-              <span className="badge-emoji">🎨</span>
-              <div>
-                <strong>Creative Minds</strong>
-                <small>Art • Music • Sports</small>
+              <div className="meta-divider"></div>
+              <div className="meta-item">
+                <span className="meta-title">Holistic Growth</span>
+                <span className="meta-desc">Academics, arts & physical play</span>
               </div>
             </div>
           </div>
         </div>
-      </div>
-
-      {/* Decorative Bottom Wave Transition */}
-      <div className="hero-wave-bottom">
-        <svg viewBox="0 0 1440 120" preserveAspectRatio="none" className="wave-svg">
-          <path 
-            fill="#FFFFFF" 
-            d="M0,32L48,48C96,64,192,96,288,96C384,96,480,64,576,48C672,32,768,32,864,48C960,64,1056,96,1152,96C1248,96,1344,64,1392,48L1440,32L1440,120L1392,120C1344,120,1248,120,1152,120C1056,120,960,120,864,120C768,120,672,120,576,120C480,120,384,120,288,120C192,120,96,120,48,120L0,120Z"
-          ></path>
-        </svg>
       </div>
     </section>
   );
