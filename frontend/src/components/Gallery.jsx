@@ -21,7 +21,7 @@ export default function Gallery({ onOpenGallery }) {
       id: 3,
       title: 'Teaching in Action',
       category: 'Mentorship',
-      image: '/assets/teacher-teaching.jpg',
+      image: 'teaching.webp',
       alt: 'Genuine photograph of a teacher teaching young Indian students'
     },
     {
