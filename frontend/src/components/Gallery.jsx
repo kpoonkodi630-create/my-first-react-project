@@ -7,14 +7,14 @@ export default function Gallery({ onOpenGallery }) {
       id: 1,
       title: 'Classroom Learning',
       category: 'Academics',
-      image: '/assets/classroom-studying.jpg',
+      image: 'teach.jpeg',
       alt: 'Genuine photograph of Indian school children studying in a classroom'
     },
     {
       id: 2,
       title: 'Playground Fun',
       category: 'Sports & Play',
-      image: '/assets/playground-play.jpg',
+      image: 'playgrould.jpeg',
       alt: 'Genuine photograph of Indian kids playing together in a school playground'
     },
     {
@@ -28,7 +28,7 @@ export default function Gallery({ onOpenGallery }) {
       id: 4,
       title: 'Library Reading',
       category: 'Knowledge',
-      image: '/assets/library-reading.jpg',
+      image: 'library.jpeg',
       alt: 'Genuine photograph of children reading books in a school library'
     },
     {
