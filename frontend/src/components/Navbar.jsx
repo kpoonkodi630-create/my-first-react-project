@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import './Navbar.css';
+import logoImg from '../assets/logo.jpg';
 
 export default function Navbar({ onOpenLogin, onOpenEnroll }) {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -44,7 +45,7 @@ export default function Navbar({ onOpenLogin, onOpenEnroll }) {
         <div className="navbar-brand" onClick={() => scrollToSection('home')}>
           <div className="logo-wrapper">
             <img 
-              src="/assets/logo.webp" 
+              src={logoImg} 
               alt="Little Champs Logo" 
               className="navbar-logo-img"
               onError={(e) => {

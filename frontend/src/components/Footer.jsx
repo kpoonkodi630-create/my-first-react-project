@@ -1,5 +1,6 @@
 import React from 'react';
 import './Footer.css';
+import logoImg from '../assets/logo.jpg';
 
 export default function Footer({ onOpenPrivacy, onOpenTerms }) {
   const scrollToSection = (id) => {
@@ -34,7 +35,7 @@ export default function Footer({ onOpenPrivacy, onOpenTerms }) {
             <div className="footer-brand" onClick={() => scrollToSection('home')}>
               <div className="footer-logo-box">
                 <img 
-                  src="/assets/logo.webp" 
+                  src={logoImg} 
                   alt="Little Champs Kids School Logo" 
                   className="footer-logo-img"
                   onError={(e) => { e.target.style.display = 'none'; }}

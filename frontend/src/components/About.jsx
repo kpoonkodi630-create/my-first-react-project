@@ -10,7 +10,7 @@ export default function About({ onOpenAbout }) {
           <div className="about-image-column">
             <div className="about-image-card">
               <img 
-                src="/assets/school-building.jpg" 
+                src="change.jpeg" 
                 alt="Genuine photograph of Little Champs Kids School Campus" 
                 className="about-building-img"
                 onError={(e) => {
